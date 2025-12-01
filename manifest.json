@@ -1,11 +1,10 @@
 {
 	"id": "days-left-timer",
 	"name": "Days Left Timer",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"minAppVersion": "0.15.0",
-	"description": "Tracks and displays days remaining until a set date.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
+	"description": "Visual countdown timers for your status bar and notes.",
+	"author": "Ayyan-j",
+	"authorUrl": "https://github.com/Ayyan-j",
 	"isDesktopOnly": false
 }
